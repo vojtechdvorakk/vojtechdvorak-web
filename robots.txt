@@ -1,0 +1,12 @@
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://vojtechdvorak.cz/wp-sitemap.xml
+
+# Obrázky Google: barevné originály ano, černobílé verze ne
+User-agent: Googlebot-Image
+Disallow: /wp-content/themes/vojtechdvorak/assets/img/foto/*-mono-
+Allow: /
+
+Sitemap: https://vojtechdvorak.cz/sitemap-fotky.xml

@@ -1,0 +1,57 @@
+/* Obsah webu – administrace */
+.vd-admin { max-width: 980px; }
+.vd-admin__intro { font-size: 14px; color: #50575e; margin: 8px 0 16px; }
+.vd-tabs { margin-bottom: 0; }
+.vd-tabs .nav-tab { margin-bottom: -1px; }
+.vd-form { position: relative; }
+.vd-enter-default { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.vd-panel { background: #fff; border: 1px solid #c3c4c7; border-top: 0; padding: 8px 24px 16px; }
+.vd-panel[hidden] { display: none; }
+.vd-panel__intro { background: #f6f7f7; border-left: 4px solid #f0743a; padding: 10px 14px; margin: 16px 0 8px; }
+.vd-heading { font-size: 15px; margin: 28px 0 8px; padding-top: 16px; border-top: 1px solid #f0f0f1; }
+.vd-row { margin: 14px 0; }
+.vd-row > label { display: block; font-weight: 600; margin-bottom: 4px; }
+.vd-row .description { margin-top: 4px; }
+.vd-row textarea { font-family: inherit; }
+.vd-row--repeater { margin-top: 0; }
+
+.vd-items { border: 1px solid #dcdcde; border-radius: 4px; background: #f6f7f7; }
+.vd-items:empty { display: none; }
+.vd-item { background: #fff; border-bottom: 1px solid #dcdcde; }
+.vd-item:last-child { border-bottom: 0; }
+.vd-item__head { display: flex; align-items: center; gap: 8px; padding: 10px 14px; cursor: pointer; user-select: none; }
+.vd-item__head:hover { background: #f6f7f7; }
+.vd-item__title { font-weight: 600; white-space: nowrap; }
+.vd-item__preview { flex: 1; color: #646970; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.vd-item__tools { display: flex; gap: 12px; white-space: nowrap; }
+.vd-item__tools .button-link { text-decoration: none; }
+.vd-item__tools .vd-remove { color: #b32d2e; }
+.vd-item__body { display: none; padding: 4px 14px 14px; border-top: 1px solid #f0f0f1; }
+.vd-item.is-open .vd-item__body { display: block; }
+.vd-item.is-open .vd-item__head { background: #f0f6fc; }
+
+.vd-img__box { min-height: 0; }
+.vd-img__preview { display: block; max-width: 220px; max-height: 180px; width: auto; height: auto; border-radius: 4px; background: #1d1b19; padding: 4px; }
+.vd-img__clear[hidden] { display: none; }
+
+.vd-reset { margin: 28px 0 0; padding-top: 12px; border-top: 1px solid #f0f0f1; text-align: right; }
+.vd-reset__btn { color: #b32d2e !important; }
+
+.vd-savebar { position: sticky; bottom: 0; z-index: 10; display: flex; align-items: center; gap: 16px; padding: 12px 24px; margin-top: 0; background: #fff; border: 1px solid #c3c4c7; border-top: 0; box-shadow: 0 -4px 12px rgba(0, 0, 0, .06); }
+.vd-savebar__hint { color: #646970; }
+
+@media (max-width: 782px) {
+  .vd-panel, .vd-savebar { padding-left: 12px; padding-right: 12px; }
+  .vd-item__preview { display: none; }
+}
+
+/* Výběr fotky ze šablony */
+.vd-pick { width: min(980px, 94vw); max-height: 86vh; padding: 20px 24px; border: 0; border-radius: 10px; box-shadow: 0 20px 60px rgba(0, 0, 0, .35); }
+.vd-pick::backdrop { background: rgba(0, 0, 0, .5); }
+.vd-pick__head { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.vd-pick__head h2 { margin: 0; }
+.vd-pick__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; margin-top: 14px; }
+.vd-pick__item { display: grid; gap: 4px; padding: 4px; border: 1px solid #dcdcde; border-radius: 8px; background: #fff; cursor: pointer; text-align: left; }
+.vd-pick__item:hover, .vd-pick__item:focus { border-color: #f0743a; outline: 0; box-shadow: 0 0 0 2px rgba(240, 116, 58, .3); }
+.vd-pick__item img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 5px; }
+.vd-pick__item span { font-size: 11px; color: #50575e; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

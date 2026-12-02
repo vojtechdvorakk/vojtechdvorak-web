@@ -1,0 +1,14 @@
+/*
+Theme Name: Vojtěch Dvořák
+Theme URI: https://vojtechdvorak.cz/
+Author: Vojtěch Dvořák
+Description: Osobní web Vojtěcha Dvořáka. Úvodní stránka 1:1 s návrhem, blog z WordPress příspěvků, kontaktní formulář a SEO. Všechny texty a fotky se upravují v administraci v menu Obsah webu.
+Version: 1.7.0
+Requires at least: 6.2
+Tested up to: 7.1
+Requires PHP: 7.4
+License: Proprietary
+Text Domain: vojtechdvorak
+*/
+
+/* Veškerý vzhled je v assets/css/style.css. Vlastní drobné úpravy dávej do Vzhled → Přizpůsobit → Doplňující CSS. */
